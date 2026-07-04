@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Technical Concepts: Code You Never Write</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .modal {
+            transition: opacity 0.25s ease;
+        }
+        body.modal-active {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Header Section -->
+    <header class="border-b border-slate-800 bg-slate-950/50 backdrop-blur sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-xl font-bold bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Code You Never Write</h1>
+                <p class="text-xs text-slate-400">Core Technical Concepts & Client-Side Capabilities</p>
+            </div>
+            <div class="text-xs bg-slate-800 border border-slate-700 text-slate-300 px-3 py-1.5 rounded-full font-mono">
+                13 Concepts • 80% of Real Use
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Grid Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="mb-8 max-w-2xl">
+            <h2 class="text-2xl font-semibold text-slate-200">Technical Competencies Dashboard</h2>
+            <p class="text-slate-400 mt-2 text-sm leading-relaxed">
+                Click on any card below to open the technical breakdown popup. Transition from a developer mindset to a high-leverage software client.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Card 1 -->
+            <div onclick="openModal('modal-1')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 01</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Code Deprecates Coding Gates</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">The classic binary choice—learn programming syntax or execute manually—is obsolete. AI operates as the developer; you are the client.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div onclick="openModal('modal-2')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 02</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Anatomy of Exact Scripts</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Code implements perfectly literal instructions at compute scale. Understand Python versus JavaScript application bounds.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div onclick="openModal('modal-3')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 03</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">The VPRF Classification Bound</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Filter every task with the Volume, Precision, Repetition, and Files framework to delineate code problems from answer problems.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div onclick="openModal('modal-4')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 04</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Forcing Actual Computation</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Neutralize conversational AI heuristics that fallback to unsafe visual approximation. Deploy the absolute Three-Line Incantation.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div onclick="openModal('modal-5')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 05</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">The Five-Section Technical Brief</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">How to build high-yield specs targeting Rules and Edge Cases instead of micromanaging the programmatic syntax layout.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div onclick="openModal('modal-6')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 06</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">The Black-Box Verification Ladder</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Five escalating systematic validation rungs including Known-Answer Tests and Plain-English runtime replays.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div onclick="openModal('modal-7')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 07</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Runtime Error Handling Lifecycle</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Shift perspective from programmatic execution failures to strategic diagnostic loops via strict stack trace pass-backs.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div onclick="openModal('modal-8')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 08</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Script Modularizing & Permanence</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Constructing highly repeatable asset architectures. Bundle your Intent Layer specs directly alongside code scripts.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div onclick="openModal('modal-9')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 09</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Surface A: Isolated Browser Sandboxes</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Leverage cloud instances via Claude.ai, ChatGPT, or Gemini. The definitive tier for zero-risk, temporary calculations.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 10 -->
+            <div onclick="openModal('modal-10')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 10</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Surface B: In-Folder Terminal Agents</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Utilize local context structures via Claude Code or OpenCode. Direct filesystem visibility without manual uploads.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 11 -->
+            <div onclick="openModal('modal-11')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 11</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Surface C: Plan-Driven Desktop Engines</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Run enterprise orchestration frameworks via Cowork and OpenWork. Safety systems powered by plan-then-approve defaults.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 12 -->
+            <div onclick="openModal('modal-12')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 12</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Blast Radius Boundary Control</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Four mandatory safety protocols to neutralize permanent dataset corruption, missing undo logs, and file wipes.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+            <!-- Card 13 -->
+            <div onclick="openModal('modal-13')" class="group relative bg-slate-850 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 hover:bg-slate-800/60 transition duration-300 cursor-pointer shadow-lg flex flex-col justify-between">
+                <div>
+                    <div class="text-xs font-mono text-indigo-400 mb-2">CONCEPT 13</div>
+                    <h3 class="text-lg font-medium text-slate-100 group-hover:text-indigo-300 transition">Map Boundaries & Production Limits</h3>
+                    <p class="text-slate-400 text-sm mt-2 line-clamp-2">Recognize the failure points of one-prompt scripting loops: multi-user systems, blind email tasks, and judgment calls.</p>
+                </div>
+                <div class="mt-4 flex items-center text-xs font-medium text-indigo-400 group-hover:translate-x-1 transition-transform w-fit">
+                    Explore Concept &rarr;
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Popup Modals Matrix -->
+    
+    <!-- Modal 1 -->
+    <div id="modal-1" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-1')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 1</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Code is no longer gated by coding</h3>
+                    </div>
+                    <button onclick="closeModal('modal-1')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Modern Large Language Models have integrated three distinct execution stacks together simultaneously:</p>
+                    <ul class="list-disc pl-5 space-y-1.5 text-slate-400">
+                        <li><strong>Execution Soundness:</strong> Generates functional code for well-constrained operations on files and text structures.</li>
+                        <li><strong>Sandbox Interpretation:</strong> Runs code automatically inside temporary environments, verifying output streams internally.</li>
+                        <li><strong>Autonomous Self-Repair:</strong> Captures programmatic runtime errors and passes diagnostics right back into the optimization loop.</li>
+                    </ul>
+                    <blockquote class="border-l-4 border-indigo-500 bg-slate-950 p-3 rounded font-medium mt-2 text-slate-200">
+                        The Core Pivot: Stop asking "Do I know how to program this script?" and start enforcing "Can I map out what exactly 'done' looks like?"
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal-2" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-2')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 2</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">What code actually is</h3>
+                    </div>
+                    <button onclick="closeModal('modal-2')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Code operates as an explicit list of syntax-driven procedures executed with zero deviation. Leave structural language choice to the model:</p>
+                    <div class="grid grid-cols-2 gap-4 my-2">
+                        <div class="bg-slate-950 p-3 rounded border border-slate-800">
+                            <span class="text-cyan-400 font-mono font-bold block text-xs">PYTHON</span>
+                            <span class="text-slate-400 text-xs mt-1 block">Default logic engine for data aggregation, math calculations, multi-file transformations, and localized automation.</span>
+                        </div>
+                        <div class="bg-slate-950 p-3 rounded border border-slate-800">
+                            <span class="text-amber-400 font-mono font-bold block text-xs">JAVASCRIPT / TS</span>
+                            <span class="text-slate-400 text-xs mt-1 block">Engine optimized for active event interfaces, interactives, user interface buttons, tools, and visual web canvases.</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400">Code is deeply deterministic: it scales computational velocity perfectly while compounding logical flaws at the exact same speed.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal-3" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-3')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 3</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">The dividing line: VPRF</h3>
+                    </div>
+                    <button onclick="closeModal('modal-3')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Before prompting, categorize tasks into <strong>Answer Problems</strong> (conceptual, reasoning) or <strong>Code Problems</strong> (computational, mechanical) using the four-signal filter:</p>
+                    <div class="space-y-2 font-mono text-xs bg-slate-950 p-4 rounded border border-slate-800">
+                        <div><span class="text-indigo-400 font-bold">[V] VOLUME:</span> More entities/records than realistic via manual operations.</div>
+                        <div><span class="text-indigo-400 font-bold">[P] PRECISION:</span> Uncompromised quantitative accuracy stakes (e.g., cash ledger bounds).</div>
+                        <div><span class="text-indigo-400 font-bold">[R] REPETITION:</span> Scheduled intervals needing absolute script consistency.</div>
+                        <div><span class="text-indigo-400 font-bold">[F] FILES:</span> The programmatic surface relies directly on raw data extracts.</div>
+                    </div>
+                    <p class="text-slate-400 text-xs mt-1">If the context configuration triggers even a single metric item, route it as a structural code implementation immediately.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div id="modal-4" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-4')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 4</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Make the AI's hands move: automatic vs. explicit</h3>
+                    </div>
+                    <button onclick="closeModal('modal-4')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Conversational LLMs will seamlessly default to text guessing on datasets when phrasing sounds narrative or qualitative. Stop conversational drift via explicit scripting commands.</p>
+                    <div class="bg-slate-950 p-4 rounded font-mono text-xs text-emerald-400 border border-slate-800">
+                        "Write and run code to answer this. Show me the code you ran. Before analyzing anything, tell me the exact row count, the column names, and the date range of the file."
+                    </div>
+                    <p class="text-slate-400 text-xs">Requiring immediate structural metadata isolates hallucinations instantly—if file counts or headers deviate, immediately flag the instance response stream as compromised.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div id="modal-5" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-5')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 5</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Brief the problem, not the program</h3>
+                    </div>
+                    <button onclick="closeModal('modal-5')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Avoid specifying code abstractions (e.g., system loops, array parameters). Provide structured domain architecture constraints instead across five strict markdown components:</p>
+                    <ol class="list-decimal pl-5 space-y-1 text-slate-400 text-xs font-mono">
+                        <li><strong>Goal:</strong> Define what structural success looks like.</li>
+                        <li><strong>Input:</strong> Specify active datasets, formats, and structural arrays.</li>
+                        <li><strong>Output:</strong> Exact report schema configurations (e.g., HTML artifacts).</li>
+                        <li><strong>Rules:</strong> Inject domain boundaries (e.g., "Fiscal thresholds initiate August 1").</li>
+                        <li><strong>Edge Cases:</strong> Explicit error routing instructions ("Isolate corrupted rows").</li>
+                    </ol>
+                    <p class="text-slate-400">Uncertain regarding implicit data inconsistencies? Force structural diagnostics: <em>"Examine this matrix file and list data anomalies before scripting runtime instructions."</em></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div id="modal-6" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-6')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 6</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Verifying work you cannot read</h3>
+                    </div>
+                    <button onclick="closeModal('modal-6')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Deploy the <strong>Verification Ladder</strong> framework to audit execution structures systematically using independent criteria constraints:</p>
+                    <div class="space-y-2 text-xs">
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800"><span class="text-indigo-400 font-mono font-bold">1. Known-Answer Test:</span> Isolate a calculated data slice to check if code math replicates expected outputs perfectly.</div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800"><span class="text-indigo-400 font-mono font-bold">2. Reality Auditing:</span> Cross-examine pipeline constraints (e.g., parsing drop discrepancies).</div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800"><span class="text-indigo-400 font-mono font-bold">3. Plain-English Replay:</span> Drive logical audits: <em>"Explain procedural actions in narrative language."</em></div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800"><span class="text-indigo-400 font-mono font-bold">4. Adversarial Check:</span> Direct systems to identify optimization vector flaws.</div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800"><span class="text-indigo-400 font-mono font-bold">5. Cross-Model Validation:</span> Run briefs across distinct model clusters to compare computational outcomes.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7 -->
+    <div id="modal-7" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-7')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 7</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Errors are dialogue, not failure</h3>
+                    </div>
+                    <button onclick="closeModal('modal-7')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Treat system execution faults as valuable diagnostic bounds rather than a block to progress. Use structural feedback patterns to guide corrections:</p>
+                    <ul class="list-disc pl-5 space-y-1 text-slate-400">
+                        <li><strong>Fatal Crashes:</strong> Feed full stack trace streams back instantly: <em>"Diagnose this error, fix the script, and rerun."</em></li>
+                        <li><strong>Semantic Misalignments:</strong> Report visual numeric anomalies explicitly: <em>"Total sum output reads $4.2M, target scale is $12M. Re-examine row extraction vectors."</em></li>
+                        <li><strong>The Three-Strike Constraint:</strong> If system updates loop repeatedly, drop the chat script layer, isolate previous assumptions, and force alternative execution methods.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 8 -->
+    <div id="modal-8" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-8')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 8</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Keep the script</h3>
+                    </div>
+                    <button onclick="closeModal('modal-8')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Transition tracking automation tools into reusable workflow assets. Build robust asset structures for recurring execution tasks:</p>
+                    <div class="bg-slate-950 p-3 rounded font-mono text-xs text-slate-400 border border-slate-800">
+                        my-scripts/<br>
+                        &nbsp;&nbsp;└── data-reconciliation/<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── brief.md &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← Intent Spec Layer<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── reconcile.py &nbsp;← Executable Asset<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── sample-data/ ──&lt; Known-Answer Engine<br>
+                    </div>
+                    <p class="text-slate-400">This separates volatile execution processes from permanent utility configurations—allowing you to scale processing outputs across departments infinitely without reading a single line of raw code syntax.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 9 -->
+    <div id="modal-9" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-9')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 9</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Claude.ai (The Home Surface)</h3>
+                    </div>
+                    <button onclick="closeModal('modal-9')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Browser sandboxes (including ChatGPT Advanced Data Analysis and Gemini) abstract away script run environments entirely by running code on secure cloud servers.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-slate-400">
+                        <li><strong>Operational Safety:</strong> Code runs in a secure, isolated cloud environment with no direct connection to local machine filesystems.</li>
+                        <li><strong>Input Vector Bounds:</strong> Tied to manual document uploads. Not practical for high-volume folders or network device configurations.</li>
+                        <li><strong>Permanence Mode:</strong> Instances clear upon closing active browser sessions; requires explicit script file extraction downloads to keep code assets.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 10 -->
+    <div id="modal-10" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-10')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 10</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Claude Code & OpenCode</h3>
+                    </div>
+                    <button onclick="closeModal('modal-10')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Terminal interfaces function as focused text workspaces placed right within local directory frameworks, moving past browser sandbox limits.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-slate-400">
+                        <li><strong>Direct File Access:</strong> Eliminates continuous manual data uploads by letting the agent view and modify directory trees directly.</li>
+                        <li><strong>Self-Healing Engine:</strong> The agent detects script failures locally, running adjustment loops directly within local files.</li>
+                        <li><strong>Automated Execution:</strong> Enables script scheduling (e.g., daily infrastructure reports) that runs automatically in the background.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 11 -->
+    <div id="modal-11" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-11')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 11</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Cowork & OpenWork</h3>
+                    </div>
+                    <button onclick="closeModal('modal-11')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Desktop client interfaces provide local operational capabilities to business professionals without requiring terminal setups.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-slate-400">
+                        <li><strong>Structured Approvals:</strong> Enforces an explicit plain-English operational map step prior to executing any script changes.</li>
+                        <li><strong>Visual Verification:</strong> Merges automated local execution with direct, step-by-step verification prompts built into the UI.</li>
+                        <li><strong>Hybrid Engine:</strong> Translates high-level visual goals into clean Python scripts, handling runtime file adjustments safely in the background.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 12 -->
+    <div id="modal-12" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-12')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 12</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">Blast radius control</h3>
+                    </div>
+                    <button onclick="closeModal('modal-12')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Scripts running directly on local machines lack built-in undo histories and often bypass system recycle bins completely. Apply four strict safety rules to manage system risks:</p>
+                    <div class="space-y-2 text-xs font-mono">
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-amber-400">1. BACKUP COPIES: Mirror target directories into safe backup states before running automated scripts.</div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-amber-400">2. DRY RUN APPROVALS: Require a preview listing every proposed file change before granting write permission.</div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-amber-400">3. TARGET SCOPING: Confine agents to specific subdirectories instead of broad user folders.</div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-amber-400">4. IMMUTABLE INPUTS: Route data outputs to entirely new files to keep base datasets pristine.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 13 -->
+    <div id="modal-13" class="modal opacity-0 pointer-events-none fixed w-full h-full top-0 left-0 flex items-center justify-center z-50">
+        <div class="modal-overlay absolute w-full h-full bg-slate-950/80 backdrop-blur-sm" onclick="closeModal('modal-13')"></div>
+        <div class="modal-container bg-slate-900 border border-slate-800 w-11/12 md:max-w-xl mx-auto rounded-xl shadow-2xl z-50 overflow-y-auto max-h-[85vh]">
+            <div class="p-6">
+                <div class="flex justify-between items-start pb-3 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">CONCEPT 13</span>
+                        <h3 class="text-xl font-bold text-slate-100 mt-1">The edge of the map</h3>
+                    </div>
+                    <button onclick="closeModal('modal-13')" class="text-slate-400 hover:text-slate-200 text-2xl font-mono leading-none">&times;</button>
+                </div>
+                <div class="mt-4 text-sm text-slate-300 space-y-3 leading-relaxed">
+                    <p>Identify where simple one-prompt scripts reach their functional limits. Move to advanced systems engineering when tasks require:</p>
+                    <ul class="list-disc pl-5 space-y-1 text-slate-400">
+                        <li><strong>Multi-User Environments:</strong> Systems needing simultaneous database connections or persistent web application structures.</li>
+                        <li><strong>Unattended Automated Actions:</strong> Background data flows operating without human verification gates.</li>
+                        <li><strong>Irreversible Network Actions:</strong> Critical tasks like final tax filings or live financial market executions.</li>
+                    </ul>
+                    <blockquote class="border-l-4 border-cyan-500 bg-slate-950 p-3 rounded font-medium mt-2 text-slate-200 text-xs">
+                        Rule of Thumb: Code executes calculation tasks perfectly; you retain the absolute requirement for contextual judgment.
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-12 border-t border-slate-800 text-center text-xs text-slate-500 font-mono">
+        Interactive Concept Matrix • Driven by Intent Specs, Executed by Code.
+    </footer>
+
+    <!-- Tab Trapping and Modal Logic Script -->
+    <script>
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            const body = document.querySelector('body');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            body.classList.add('modal-active');
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            const body = document.querySelector('body');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            body.classList.remove('modal-active');
+        }
+
+        // Close on escape key press
+        document.addEventListener('keydown', function(evt) {
+            if (evt.key === 'Escape') {
+                const activeModal = document.querySelector('.modal:not(.opacity-0)');
+                if (activeModal) {
+                    closeModal(activeModal.id);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
